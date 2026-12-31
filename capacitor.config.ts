@@ -1,0 +1,1 @@
+import type { CapacitorConfig } from '@capacitor/cli'; const config: CapacitorConfig = { appId:'com.andra.creative.studio', appName:'ANDRA AI Creative Studio Premium', webDir:'dist', bundledWebRuntime:false }; export default config;

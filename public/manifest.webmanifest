@@ -1,0 +1,9 @@
+{
+  "name": "ANDRA AI CREATIVE STUDIO PREMIUM",
+  "short_name": "ANDRA AI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d100e",
+  "theme_color": "#101411",
+  "icons": []
+}
